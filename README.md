@@ -1,6 +1,6 @@
 # Yazan Alzaghloul — Portfolio
 
-Personal portfolio site for Yazan Alzaghloul, Engineering Manager, Senior Software Engineer and Mobile Architect.
+Personal portfolio site for Yazan Alzaghloul, Engineering Manager, Software Engineer and Mobile Architect.
 
 **Live site:** https://yazan-alzaghloul.github.io/portfolio/
 
